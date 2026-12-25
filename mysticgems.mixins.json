@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "de.mysticgems.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LivingEntityMixin",
+    "AdvancementMixin",
+    "SmithingMixin",
+    "CraftMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

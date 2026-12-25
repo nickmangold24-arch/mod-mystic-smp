@@ -1,0 +1,38 @@
+{
+  "unlock": {
+    "subtitle": "subtitles.mysticgems.unlock",
+    "sounds": [
+      "mysticgems:unlock"
+    ]
+  },
+  "morph": {
+    "subtitle": "subtitles.mysticgems.morph",
+    "sounds": [
+      "mysticgems:morph"
+    ]
+  },
+  "phantom": {
+    "subtitle": "subtitles.mysticgems.phantom",
+    "sounds": [
+      "mysticgems:phantom"
+    ]
+  },
+  "shrink": {
+    "subtitle": "subtitles.mysticgems.shrink",
+    "sounds": [
+      "mysticgems:shrink"
+    ]
+  },
+  "grow": {
+    "subtitle": "subtitles.mysticgems.grow",
+    "sounds": [
+      "mysticgems:grow"
+    ]
+  },
+  "mix": {
+    "subtitle": "subtitles.mysticgems.mix",
+    "sounds": [
+      "mysticgems:mix"
+    ]
+  }
+}

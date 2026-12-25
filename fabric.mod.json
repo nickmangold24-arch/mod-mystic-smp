@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "mysticgems",
+  "version": "${version}",
+  "name": "Mystic Gems",
+  "description": "Vier mystische Kristalle für dein SMP.",
+  "license": "All-Rights-Reserved",
+  "icon": "assets/mysticgems/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.mysticgems.MysticGems"
+    ],
+    "client": [
+      "de.mysticgems.client.MysticGemsClient"
+    ]
+  },
+  "mixins": [
+    "mysticgems.mixins.json",
+    {
+      "config": "mysticgems.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

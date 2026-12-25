@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "de.mysticgems.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRenderManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
